@@ -1,0 +1,17 @@
+﻿.header-box {
+    background-image: url("./Mask Group (3).svg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 420px;
+}
+
+@media (max-width: 768px) {
+    .header-box {
+        min-height: 260px;
+        background-position: top center;
+    }
+}
+
+
+

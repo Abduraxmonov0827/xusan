@@ -1,0 +1,158 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WeFinance — Skills & News</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link rel="stylesheet" href="main.css">
+</head>
+<body data-page="skills">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>News & Insights</h1>
+        <p class="section-lead">Latest updates from the world of finance and business.</p>
+        <div class="d-flex flex-wrap justify-content-center gap-4 mt-4">
+          <img src="./pexels-fauxels-3182765-removebg 2.svg" alt="" class="rounded-4 shadow" style="max-width:220px">
+          <img src="./Group 115.svg" alt="" class="rounded-4 shadow" style="max-width:220px">
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-white">
+      <div class="container text-center mb-4">
+        <p class="section-label">Our Blog</p>
+        <h2 class="section-title">Latest News</h2>
+        <div class="filter-toolbar mx-auto mt-3 d-flex flex-wrap gap-2 justify-content-center">
+          <input id="newsSearch" type="search" class="form-control" placeholder="Search news..." aria-label="Search news">
+          <select id="newsSort" class="form-select" style="max-width:200px" aria-label="Sort news">
+            <option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option>
+            <option value="az">Title A-Z</option>
+            <option value="za">Title Z-A</option>
+          </select>
+        </div>
+        <p id="newsEmpty" class="text-muted small mt-3 d-none">Hech qanday yangilik topilmadi.</p>
+      </div>
+      <div class="container">
+        <div class="row g-4" id="newsGrid">
+          <div class="col-md-4" data-news-item data-date="2021-01-20">
+            <article class="card news-card">
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80" class="card-img-top" alt="News" loading="lazy">
+              <div class="card-body">
+                <p class="date">January 20, 2021</p>
+                <h5 class="fw-bold">Debating basics you forgot to update</h5>
+                <p class="text-muted small">Far far away, behind the word mountains...</p>
+                <button class="btn btn-sm btn-primary rounded-pill">Read More</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4" data-news-item data-date="2021-02-15">
+            <article class="card news-card">
+              <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=600&q=80" class="card-img-top" alt="News" loading="lazy">
+              <div class="card-body">
+                <p class="date">February 15, 2021</p>
+                <h5 class="fw-bold">How food factors into brainstorming</h5>
+                <p class="text-muted small">Separated they live in Bookmarksgrove...</p>
+                <button class="btn btn-sm btn-primary rounded-pill">Read More</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4" data-news-item data-date="2021-03-05">
+            <article class="card news-card">
+              <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&q=80" class="card-img-top" alt="News" loading="lazy">
+              <div class="card-body">
+                <p class="date">March 05, 2021</p>
+                <h5 class="fw-bold">Tax tips for small business</h5>
+                <p class="text-muted small">Even the all-powerful Pointing has no control...</p>
+                <button class="btn btn-sm btn-primary rounded-pill">Read More</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-brand">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <p class="section-label opacity-75">Business</p>
+            <h2 class="section-title text-white">Professional Finance For Your Business</h2>
+            <p class="opacity-90">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
+            <button class="btn btn-dark rounded-pill">Let's Talk</button>
+          </div>
+          <div class="col-lg-6">
+            <div class="row g-3">
+              <div class="col-6"><img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?w=300&q=80" class="img-shape shadow" alt=""></div>
+              <div class="col-6 mt-4"><img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=300&q=80" class="img-shape shadow" alt=""></div>
+              <div class="col-6"><img src="https://images.unsplash.com/photo-1522071823991-b5ae72643156?w=300&q=80" class="img-shape shadow" alt=""></div>
+              <div class="col-6 mt-4"><img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=300&q=80" class="img-shape shadow" alt=""></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-5">
+            <div class="card service-card bg-brand h-100 p-4 text-center">
+              <div class="display-4 mb-2">💼</div>
+              <h3 class="fw-bold">Who We Are</h3>
+              <p class="small opacity-90">Far far away, behind the word mountains, far from the countries Vokalia.</p>
+              <button class="btn btn-warning rounded-pill btn-sm">Read More</button>
+            </div>
+          </div>
+          <div class="col-md-7">
+            <p class="section-label">Some Facts</p>
+            <h2 class="section-title">A Few Facts About Our Company</h2>
+            <div class="skill-block mt-3">
+              <div class="mb-4">
+                <div class="d-flex justify-content-between fw-bold mb-2"><span>Tax & Payroll</span><span>88%</span></div>
+                <div class="progress"><div class="progress-bar" style="width:88%"></div></div>
+              </div>
+              <div>
+                <div class="d-flex justify-content-between fw-bold mb-2"><span>Business Strategy</span><span>92%</span></div>
+                <div class="progress"><div class="progress-bar" style="width:92%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-white">
+      <div class="container">
+        <p class="section-label">Planning</p>
+        <h2 class="section-title mb-4">Financial Planning For Safe Investment</h2>
+        <div class="row g-3">
+          <div class="col-md-4"><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=500&q=80" class="img-fluid rounded-4 shadow" alt=""></div>
+          <div class="col-md-4"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&q=80" class="img-fluid rounded-4 shadow" alt=""></div>
+          <div class="col-md-4"><img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=500&q=80" class="img-fluid rounded-4 shadow" alt=""></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-band">
+          <h2 class="fw-bold mb-4">Let's Start A Project Together</h2>
+          <button class="btn btn-light btn-lg rounded-pill" data-contact>Contact Us</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script src="layout.js"></script>
+  <script src="skills.js"></script>
+  <script src="enhancements.js"></script>
+</body>
+</html>

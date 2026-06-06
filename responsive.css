@@ -1,0 +1,304 @@
+/* Shared responsive styles for WeFinance project */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Hero / header sections */
+.header-box {
+  background-image: url("./Mask Group (3).svg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 420px;
+  padding: 3rem 1.5rem;
+}
+
+.header-box.d-flex {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2rem;
+  padding: 3rem clamp(1rem, 4vw, 3rem);
+}
+
+.header-box.d-flex > div {
+  flex: 1 1 280px;
+  min-width: 0;
+}
+
+/* Responsive flex rows — apply class explicitly in HTML */
+.responsive-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Override inline fixed card widths */
+.card[style*="width"] {
+  width: 100% !important;
+  max-width: 22rem;
+}
+
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 1rem;
+}
+
+.card-grid .card {
+  flex: 1 1 280px;
+  max-width: 22rem;
+}
+
+/* Job search bar */
+.job-search-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 1rem;
+  padding: 1.5rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.job-search-bar input {
+  flex: 1 1 200px;
+  padding: 0.75rem 1rem;
+  border: 1px solid #dee2e6;
+  border-radius: 999px;
+  font-size: 1rem;
+}
+
+.job-search-bar .search-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+/* Jobs grid */
+.jobs-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.jobs-grid .card {
+  flex: 1 1 280px;
+  max-width: 18rem;
+}
+
+.jobs-empty {
+  text-align: center;
+  color: #64748b;
+  padding: 2rem;
+  width: 100%;
+}
+
+/* Footer responsive */
+.site-footer {
+  padding: 2rem 1rem;
+}
+
+.site-footer .footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.site-footer .footer-col {
+  flex: 1 1 140px;
+  min-width: 0;
+}
+
+.site-footer .footer-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+
+/* Stats row fix */
+.stats-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.stats-row .stat-item {
+  text-align: center;
+  min-width: 120px;
+}
+
+/* Section two-column */
+.section-split {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem 1rem;
+}
+
+.section-split > div {
+  flex: 1 1 280px;
+  min-width: 0;
+}
+
+/* Navbar: only one active link */
+.navbar-nav .nav-link.active {
+  font-weight: 700;
+}
+
+/* Loading overlay */
+.page-loading {
+  position: fixed;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  transition: opacity 0.3s;
+}
+
+.page-loading.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.page-loading .spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #e2e8f0;
+  border-top-color: #2563eb;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+  .header-box {
+    min-height: 320px;
+  }
+
+  .header-box.d-flex > div img {
+    max-width: 100%;
+  }
+
+  .skill-container {
+    max-width: 100%;
+  }
+
+  .overlap-img-2,
+  .overlap-img-3 {
+    width: 100% !important;
+    margin: 0.5rem 0;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .header-box {
+    min-height: 260px;
+    background-position: top center;
+    text-align: center;
+  }
+
+  .header-box.d-flex {
+    flex-direction: column;
+  }
+
+  .header-box .btn {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .job-search-bar {
+    flex-direction: column;
+  }
+
+  .job-search-bar .search-actions {
+    width: 100%;
+  }
+
+  .job-search-bar .search-actions .btn {
+    flex: 1;
+  }
+
+  .navbar-nav .nav-link {
+    margin: 0.25rem 0 !important;
+  }
+
+  .img-header-1,
+  .img-header-2 {
+    width: 100% !important;
+    max-width: 280px;
+    height: auto !important;
+    margin-left: 0 !important;
+  }
+
+  .header-images {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .image-grid-custom {
+    grid-template-columns: 1fr;
+  }
+
+  .blue-image-bg {
+    border-radius: 0 50px 0 0;
+    margin-bottom: 50px;
+    height: 250px;
+  }
+
+  .overlap-img-1 {
+    width: 100% !important;
+    left: 0 !important;
+  }
+
+  center,
+  .text-center-mobile {
+    text-align: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .card-grid .card,
+  .jobs-grid .card {
+    max-width: 100%;
+  }
+
+  .display-3,
+  .display-4,
+  .display-5 {
+    font-size: calc(1.5rem + 1.5vw);
+  }
+}

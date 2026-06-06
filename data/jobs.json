@@ -1,0 +1,8 @@
+[
+  { "id": 1, "title": "Accounting Manager", "location": "Remote/World Wide", "category": "accounting", "salary": 5200 },
+  { "id": 2, "title": "Sales Marketing", "location": "Remote/World Wide", "category": "marketing", "salary": 4100 },
+  { "id": 3, "title": "Tax Accounting", "location": "Remote/World Wide", "category": "accounting", "salary": 4800 },
+  { "id": 4, "title": "UI/UX Designer", "location": "Remote/World Wide", "category": "design", "salary": 3900 },
+  { "id": 5, "title": "Developer", "location": "Remote/World Wide", "category": "tech", "salary": 5500 },
+  { "id": 6, "title": "Product Designer", "location": "Remote/World Wide", "category": "design", "salary": 4200 }
+]
